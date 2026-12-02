@@ -1,0 +1,18 @@
+# Leverine
+
+A one-person software studio in Kemptville, Ontario, Canada — maker of File Handler and Capture Vault.
+
+## Applications
+
+- **[File Handler](https://github.com/Leverine/Leverine-File-Handler)** — file manager for Android and Meta Quest: dual-pane browsing, SSH/SFTP hosts, real resumable background transfers, and an encrypted vault.
+- **[Capture Vault](https://github.com/Leverine/Capture-Vault)** — verified offload of Quest screenshots and recordings to your phone, PC, or NAS, organised by game. No account, no cloud, no Developer Mode. *(In development.)*
+
+## Services
+
+- **Leverine Licensing** — a hosted licensing service for indie developers. *(Planned — its repo lands here when built.)*
+
+## Website
+
+- **[Leverine-Website](https://github.com/Leverine/Leverine-Website)** — the company site for [leverine.com](https://leverine.com).
+
+Contact: development@leverine.com · Support: support@leverine.com
