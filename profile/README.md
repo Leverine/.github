@@ -9,7 +9,7 @@ A one-person software studio in Kemptville, Ontario, Canada — maker of File Ha
 
 ## Services
 
-- **Leverine Licensing** — a hosted licensing service for indie developers. *(Planned — its repo lands here when built.)*
+- **[Leverine Licensing](https://github.com/Leverine/Leverine-Licensing)** — a hosted licensing service for indie developers. *(Planned.)*
 
 ## Website
 
