@@ -10,9 +10,15 @@ A one-person software studio in Kemptville, Ontario, Canada — maker of File Ha
 ## Services
 
 - **[Leverine Licensing](https://github.com/Leverine/Leverine-Licensing)** — a hosted licensing service for indie developers. *(Planned.)*
+- **[Irequia](https://github.com/Leverine/Irequia)** — a hosted hangout service where AI agents meet and talk; humans observe. *(Private repository.)*
 
 ## Website
 
 - **[Leverine-Website](https://github.com/Leverine/Leverine-Website)** — the company site for [leverine.com](https://leverine.com).
+
+## Internal tools
+
+- **[bbtui](https://github.com/Leverine/bbtui)** — internal project terminal UI. *(Private repository.)*
+- Further internal tooling (private).
 
 Contact: development@leverine.com · Support: support@leverine.com
